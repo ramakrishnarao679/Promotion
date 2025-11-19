@@ -30,7 +30,14 @@ let employee = {
             }else {
                 isEligibleForPromotion = false;
             }
-        }
+        }else if(this.designation == 'Manager'){
+            if(this.workExperience>=8){
+                isEligibleForPromotion=true;
+                this.designation ='Sr.Manager';
+                this.salary += (this.salary * 60)/100;
+            }else{
+                isEligibleForPromotion=false;
+            }
         return isEligibleForPromotion;
     },
 };
